@@ -1,11 +1,11 @@
 <!-- Header -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3B82F6,100:8B5CF6&height=180&section=header&text=Kiran%20Choudhari&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building%20the%20Future%20with%20Code%20and%20AI&descAlignY=52&descSize=18" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3B82F6,100:1E40AF&height=180&section=header&text=Kiran%20Choudhari&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Security%20Operations%20%7C%20AI%20Engineering&descAlignY=52&descSize=18" alt="Header"/>
 
   <!-- Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Full-Stack+Developer+%F0%9F%92%BB;Machine+Learning+Engineer+%F0%9F%A4%96;Building+AI-Powered+Applications+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=100&lines=Security+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+evidence-first+AI+for+the+SOC+%F0%9F%A4%96;SC-200+Certified+%E2%9C%85" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -13,7 +13,7 @@
   <!-- Profile Views & Followers -->
   <img src="https://komarev.com/ghpvc/?username=choudharikiranv15&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/choudharikiranv15?tab=followers">
-    <img src="https://img.shields.io/github/followers/choudharikiranv15?label=Followers&style=for-the-badge&color=purple" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/choudharikiranv15?label=Followers&style=for-the-badge&color=0369a1" alt="Followers"/>
   </a>
 
 </div>
@@ -25,13 +25,13 @@
 
 <img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-- 🌍 Based in **Bangalore, India 🇮🇳**
+- 🛡️ **System Engineer (Security Operations)** @ Stratogent Technology Services
+- 🔎 Investigating identity, phishing, cloud and endpoint alerts in a **24x7 managed SOC** across multiple client environments
+- 🤖 Building **evidence-first AI tools** for threat intelligence and incident analysis
+- 📜 **Microsoft Certified: Security Operations Analyst Associate (SC-200)**
 - 🎓 B.E. in **AI & ML** @ MVJ College of Engineering
-- 🔭 Currently working on **AI-powered voice applications**
-- 🌱 Exploring **LLMs, RAG Systems & Cloud Architecture**
-- 👯 Open to collaborate on **innovative full-stack & ML projects**
-- 💬 Ask me about **SQL, Node.js, Python, Javascript, System Design**
-- ⚡ Fun fact: **I mass-coordinated VertechX tech fest with 200+ volunteers! 🎯**
+- 🌍 Based in **Bengaluru, India 🇮🇳**
+- 💬 Ask me about **alert triage, phishing analysis, RAG and multi-agent pipelines**
 
 <br clear="right"/>
 
@@ -42,44 +42,38 @@
 
 <div align="center">
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### Security Operations
+![Fluency SIEM](https://img.shields.io/badge/Fluency_SIEM-0F172A?style=for-the-badge)
+![Arctic Wolf](https://img.shields.io/badge/Arctic_Wolf-0F172A?style=for-the-badge)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=for-the-badge)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
+![SentinelOne](https://img.shields.io/badge/SentinelOne-6B0AEA?style=for-the-badge)
+![TheHive](https://img.shields.io/badge/TheHive-F2A900?style=for-the-badge&logoColor=black)
+![ConnectWise](https://img.shields.io/badge/ConnectWise-0F172A?style=for-the-badge)
+![OSINT](https://img.shields.io/badge/OSINT-0F172A?style=for-the-badge)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+### Threat Intelligence
+![NVD](https://img.shields.io/badge/NVD-1E3A8A?style=for-the-badge)
+![CISA KEV](https://img.shields.io/badge/CISA_KEV-1E3A8A?style=for-the-badge)
+![CVE / CVSS](https://img.shields.io/badge/CVE_%2F_CVSS-1E3A8A?style=for-the-badge)
+
+### AI & Automation
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-0EA5E9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent_Design-0EA5E9?style=for-the-badge)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-0EA5E9?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps & Tools
+### Languages, Cloud & Tools
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
 
@@ -94,88 +88,63 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ DokGuru - AI Voice QA
-**Your AI Document Teacher**
+### 🛡️ ThreatIntel AI
+**Evidence-First SOC Assistant**
 
-An intelligent voice-powered document Q&A system with multilingual TTS, real-time streaming responses, and RAG architecture.
+Threat intelligence assistant for SOC analysts, running in Discord via OpenClaw. Investigates CVEs (NVD, CISA KEV, EPSS), checks IP, domain, URL and hash reputation, triages pasted alerts and analyzes phishing emails. Every fact is sourced and timestamped, and answers are checked against the evidence before they are sent.
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![OpenClaw](https://img.shields.io/badge/-OpenClaw-0EA5E9?style=flat-square)
+![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+![LLM](https://img.shields.io/badge/-LLM-0F172A?style=flat-square)
 
-[🔗 Live Demo](https://dokguru.in) • [📂 Repo](https://github.com/choudharikiranv15/DocuMind-Voice-QA-System)
+[🔗 Portfolio](https://kiran-choudhari-portfolio.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 ShopEase
-**E-Commerce Platform**
+### ⚙️ OpsPilot AI CLI
+**Agentic Incident Analysis & Troubleshooting**
 
-Full-featured shopping platform with OTP authentication, cart management, and admin dashboard.
+Multi-agent CLI published on PyPI. Planner, Verifier, Fixer and Remediation agents analyze logs, config, dependencies and Docker setups to find likely root causes, with confidence scoring, P0–P3 severity and dry-run-only fixes.
 
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/-Agentic_AI-0EA5E9?style=flat-square)
 
-[🔗 Live Demo](https://shopease-cyan.vercel.app) • [📂 Repo](https://github.com/choudharikiranv15/ShopEase)
+[📦 PyPI](https://pypi.org/project/opspilot-ai/) • [📂 Repo](https://github.com/choudharikiranv15/OpsPilot-AI)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### OpsPilot - AI Debugging Agent
-**Agentic Reliability Assistant**
+### 🎙️ DokGuru
+**Multilingual Document Intelligence**
 
-Local-first agentic debugging tool that analyzes project artifacts, reasons about runtime failures, verifies hypotheses using deterministic tools, and generates confidence-gated, dry-run fix suggestions.
+AI document assistant: upload a document, ask questions about it, and get answers in English or Kannada with text-to-speech playback.
 
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLM](https://img.shields.io/badge/-LLM-7A2E8F?style=flat-square&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/-Agentic_AI-FF6C37?style=flat-square&logo=artstation&logoColor=white)
-![CLI](https://img.shields.io/badge/-CLI-4A90E2?style=flat-square&logo=terminal&logoColor=white)
-![Typer](https://img.shields.io/badge/-Typer-000000?style=flat-square&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/-RAG-0EA5E9?style=flat-square)
 
-
-[📂 Repo](https://github.com/choudharikiranv15/opspilot)
+[🔗 Live](https://dokguru.in) • [📂 Repo](https://github.com/choudharikiranv15/DocuMind-Voice-QA-System)
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 Inventory Billing System
-**Business Management Solution**
+### 🌐 Portfolio
+**Security Operations × AI Engineering**
 
-Complete inventory and billing solution with real-time stock tracking, invoice generation, and analytics dashboard.
+Experience, projects and credentials in one place.
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-[📂 Repo](https://github.com/choudharikiranv15/Inventory-billing-system)
+[🔗 kiran-choudhari-portfolio.vercel.app](https://kiran-choudhari-portfolio.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-<!-- GitHub Stats -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> GitHub Analytics
-
-<!-- <div align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=choudharikiranv15&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4&icon_color=A855F7&text_color=ffffff&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-</div>
-
-<div align="center">
-  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=choudharikiranv15&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06B6D4&text_color=ffffff&langs_count=8" alt="Top Languages"/>
-</div> -->
-
-<!-- Activity Graph -->
-<div align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=choudharikiranv15&bg_color=0D1117&color=06B6D4&line=A855F7&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
 </div>
 
 ---
@@ -185,28 +154,46 @@ Complete inventory and billing solution with real-time stock tracking, invoice g
 
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-**🤖 AI Intern**
-*Crafttech 360* • Sep – Nov 2025
+**🛡️ System Engineer (Security Operations)**
+*Stratogent Technology Services* • Feb 2026 – Present
 
-- Built CI/CD pipelines on Azure - reduced latency 25%, deployment time 40%
-- Developed RAG system for AI-powered screen-free toy (Cheeko)
-- Containerized services with Docker, integrated PostgreSQL & Redis
+- Triaged and closed 300+ alert tickets across multiple client environments in a 24x7 managed SOC
+- Investigated risky sign-ins, impossible travel, phishing emails and AWS access alerts, escalating to L2 with documented evidence
+- Built Fluency SIEM queries and dashboards that automate monthly client reporting, saving 60–80 minutes per cycle
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-**🎪 Chief Coordinator - VertechX**
+**🎪 Chief Coordinator – VertechX 12.0**
 *MVJ College of Engineering* • Jun – Dec 2024
 
-- Led a team of 200+ volunteers across the tech fest
-- Successfully conducted a hackathon with 50+ teams participation
-- Organized 30+ tech events and workshops
+- Co-led a three-day tech fest with a 15-member core team and 250+ volunteers
+- Delivered 30+ workshops and 30+ events with 500+ registrations
+- Managed planning, budgeting, logistics and sponsor coordination
 
 </td>
 </tr>
 </table>
+
+---
+
+<!-- Certifications & Awards -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="28" /> Certifications & Awards
+
+- 📜 [**Microsoft Certified: Security Operations Analyst Associate (SC-200)**](https://learn.microsoft.com/en-us/users/kiranvijaykumarchoudhari-1393/credentials/74f9c9c1382ab284) — Microsoft, Oct 2026
+- 🤖 [**AI Agents for Cybersecurity**](https://www.linkedin.com/learning/certificates/d2b028409909f4545de9c889352d50686ceba8d99aafa67960e736216af91ed6) — LinkedIn Learning, Aug 2026
+- 🏆 [**NOC AI Innovation Quest — Winning Idea**](https://lnkd.in/p/gvrxrzAR) — Stratogent Technology Services, Jul 2026: selected as a winning entry for proposing an autonomous NOC copilot concept
+
+---
+
+<!-- GitHub Stats -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> GitHub Activity
+
+<div align="center">
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=choudharikiranv15&bg_color=0D1117&color=38BDF8&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
+</div>
 
 ---
 
@@ -215,6 +202,7 @@ Complete inventory and billing solution with real-time stock tracking, invoice g
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kiran-choudhari-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kiranchoudhari-1510m)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choudharikiranv2003@gmail.com)
 
@@ -225,7 +213,7 @@ Complete inventory and billing solution with real-time stock tracking, invoice g
 <!-- Footer -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:3B82F6,100:06B6D4&height=100&section=footer" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,50:3B82F6,100:06B6D4&height=100&section=footer" alt="Footer"/>
 
   **Thanks for visiting!** 🚀
 
