@@ -189,10 +189,34 @@ Experience, projects and credentials in one place.
 ---
 
 <!-- GitHub Stats -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> GitHub Activity
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> GitHub Dashboard
 
+<!-- Contribution activity over the last year -->
 <div align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=choudharikiranv15&bg_color=0D1117&color=38BDF8&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
+  <a href="https://github.com/choudharikiranv15?tab=overview">
+    <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=choudharikiranv15&theme=transparent" alt="Contribution activity over the last year"/>
+  </a>
+</div>
+
+<!-- Stats + languages -->
+<div align="center">
+  <a href="https://github.com/choudharikiranv15?tab=repositories">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=choudharikiranv15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=3B82F6&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
+  </a>
+  <a href="https://github.com/choudharikiranv15?tab=repositories">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=choudharikiranv15&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=6" alt="Most Used Languages"/>
+  </a>
+</div>
+
+<!-- Streak -->
+<div align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=choudharikiranv15&hide_border=true&background=0D1117&ring=38BDF8&fire=3B82F6&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub Streak"/>
+</div>
+
+<!-- When I commit + repos by language -->
+<div align="center">
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=choudharikiranv15&theme=transparent&utcOffset=5.5" alt="Commits by hour of day (IST)"/>
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=choudharikiranv15&theme=transparent" alt="Repositories per language"/>
 </div>
 
 ---
