@@ -98,7 +98,7 @@ Threat intelligence assistant for SOC analysts, running in Discord via OpenClaw.
 ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![LLM](https://img.shields.io/badge/-LLM-0F172A?style=flat-square)
 
-[🔗 Portfolio](https://kiran-choudhari-portfolio.vercel.app/)
+[🔗 Portfolio](https://www.kiranchoudhari.com/)
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +139,7 @@ AI document assistant: upload a document, ask questions about it, and get answer
 
 Experience, projects and credentials in one place.
 
-[🔗 kiran-choudhari-portfolio.vercel.app](https://kiran-choudhari-portfolio.vercel.app/)
+[🔗 kiranchoudhari.com](https://www.kiranchoudhari.com/)
 
 </td>
 </tr>
@@ -226,7 +226,7 @@ Experience, projects and credentials in one place.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kiran-choudhari-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.kiranchoudhari.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kiranchoudhari-1510m)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choudharikiranv2003@gmail.com)
 
