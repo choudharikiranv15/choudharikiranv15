@@ -123,13 +123,14 @@ Multi-agent CLI published on PyPI. Planner, Verifier, Fixer and Remediation agen
 ### 🎙️ DokGuru
 **Multilingual Document Intelligence**
 
-AI document assistant: upload a document, ask questions about it, and get answers in English or Kannada with text-to-speech playback.
+AI document assistant: upload PDFs, ask questions in plain language, and get answers with voice output in English, Hindi or Kannada, powered by RAG with semantic search.
 
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/-Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
 ![RAG](https://img.shields.io/badge/-RAG-0EA5E9?style=flat-square)
 
-[🔗 Live](https://dokguru.in) • [📂 Repo](https://github.com/choudharikiranv15/DocuMind-Voice-QA-System)
+[🔗 Live](https://dokguru.vercel.app/) • [📂 Repo](https://github.com/choudharikiranv15/DokGuru-AI-Document-Assistant)
 
 </td>
 <td width="50%" valign="top">
