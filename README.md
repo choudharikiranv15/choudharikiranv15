@@ -5,7 +5,7 @@
 
   <!-- Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=100&lines=Security+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+evidence-first+AI+for+the+SOC+%F0%9F%A4%96;SC-200+Certified+%E2%9C%85" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=130&lines=Security+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+evidence-first+AI+for+the+SOC+%F0%9F%A4%96;SC-200+Certified+%E2%9C%85;Claude+Certified+Architect+%E2%80%93+Foundations+%F0%9F%A7%A0" alt="Typing SVG" />
   </a>
 
   <br/>
