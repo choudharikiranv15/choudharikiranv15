@@ -28,7 +28,7 @@
 - 🛡️ **System Engineer (Security Operations)** @ Stratogent Technology Services
 - 🔎 Investigating identity, phishing, cloud and endpoint alerts in a **24x7 managed SOC** across multiple client environments
 - 🤖 Building **evidence-first AI tools** for threat intelligence and incident analysis
-- 📜 **Microsoft Certified: Security Operations Analyst Associate (SC-200)**
+- 📜 **Claude Certified Architect – Foundations** (Anthropic) and **Microsoft Certified: Security Operations Analyst Associate (SC-200)**
 - 🎓 B.E. in **AI & ML** @ MVJ College of Engineering
 - 🌍 Based in **Bengaluru, India 🇮🇳**
 - 💬 Ask me about **alert triage, phishing analysis, RAG and multi-agent pipelines**
@@ -160,7 +160,7 @@ Experience, projects and credentials in one place.
 **🛡️ System Engineer (Security Operations)**
 *Stratogent Technology Services* • Feb 2026 – Present
 
-- Triaged and closed 300+ alert tickets across multiple client environments in a 24x7 managed SOC
+- Triaged and closed 350+ alert tickets across multiple client environments in a 24x7 managed SOC
 - Investigated risky sign-ins, impossible travel, phishing emails and AWS access alerts, escalating to L2 with documented evidence
 - Built Fluency SIEM queries and dashboards that automate monthly client reporting, saving 60–80 minutes per cycle
 
@@ -183,6 +183,7 @@ Experience, projects and credentials in one place.
 <!-- Certifications & Awards -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="28" /> Certifications & Awards
 
+- 🧠 [**Claude Certified Architect – Foundations**](https://www.credly.com/badges/803d8203-ecac-4b5a-943e-fffb255fa4b4/public_url) — Anthropic, Dec 2026
 - 📜 [**Microsoft Certified: Security Operations Analyst Associate (SC-200)**](https://learn.microsoft.com/en-us/users/kiranvijaykumarchoudhari-1393/credentials/74f9c9c1382ab284) — Microsoft, Oct 2026
 - 🤖 [**AI Agents for Cybersecurity**](https://www.linkedin.com/learning/certificates/d2b028409909f4545de9c889352d50686ceba8d99aafa67960e736216af91ed6) — LinkedIn Learning, Aug 2026
 - 🏆 [**NOC AI Innovation Quest — Winning Idea**](https://lnkd.in/p/gvrxrzAR) — Stratogent Technology Services, Jul 2026: selected as a winning entry for proposing an autonomous NOC copilot concept
